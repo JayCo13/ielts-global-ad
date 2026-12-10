@@ -436,7 +436,7 @@ export default function CreatorProgram() {
                     <div className="px-4 sm:px-6 lg:px-8 py-8 w-full max-w-9xl mx-auto">
                         <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
                             <h1 className="text-2xl md:text-3xl text-gray-800 dark:text-gray-100 font-bold">Work With Us (UGC Creator)</h1>
-                            <a href="https://englishoncomputer.com/work-with-us" target="_blank" rel="noreferrer" className="text-sm text-indigo-600 hover:underline">Xem trang ↗</a>
+                            <a href="https://ieltscomputertest.com/work-with-us" target="_blank" rel="noreferrer" className="text-sm text-indigo-600 hover:underline">Xem trang ↗</a>
                         </div>
                         <div className="flex gap-1 border-b border-gray-200 dark:border-gray-700 mb-4 overflow-x-auto">
                             {TABS.map(([k, l]) => (
