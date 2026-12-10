@@ -45,8 +45,15 @@ export default defineConfig({
       }
     }
   },
+  // Only expose NODE_ENV and explicitly public vars to the client bundle.
+  // Spreading the whole process.env here inlined every build-machine env var
+  // (Netlify tokens, and any future API key) into the public JS.
   define: {
-    'process.env': process.env
+    'process.env': Object.fromEntries(
+      Object.entries(process.env).filter(([key]) =>
+        key === 'NODE_ENV' || /^(VITE_|REACT_APP_|NEXT_PUBLIC_)/.test(key)
+      )
+    )
   },
   plugins: [react()],
   resolve: {
