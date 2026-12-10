@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import loginImage from '../../images/logo-eoc.png';
+import loginImage from '../../images/logo-kangaroo.webp';
 import API_BASE from '../../config/api';
 import fetchWithTimeout from '../../utils/fetchWithTimeout';
 
@@ -144,7 +144,7 @@ const LoginForm = () => {
                             alt="Logo"
                             width={200}
                             height={170}
-                            className="hover:scale-105 transition-transform duration-300"
+                            className="object-contain hover:scale-105 transition-transform duration-300"
                         />
                         <i><span className="text-gray-600 text-lg font-semibold">
                             Powered by Jayden Co

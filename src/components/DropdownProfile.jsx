@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Transition from '../utils/Transition';
 
-import UserAvatar from '../images/logo-eoc-icon.png';
+import UserAvatar from '../images/logo-kangaroo.webp';
 
 function DropdownProfile({
   align
@@ -49,7 +49,7 @@ function DropdownProfile({
         onClick={() => setDropdownOpen(!dropdownOpen)}
         aria-expanded={dropdownOpen}
       >
-        <img className="w-10 h-10 rounded-full" src={UserAvatar} width="42" height="42" alt="User" />
+        <img className="w-10 h-10 rounded-full object-contain bg-white" src={UserAvatar} width="42" height="42" alt="User" />
         <div className="flex items-center truncate">
           <span className="truncate ml-2 text-sm font-medium text-gray-600 dark:text-gray-100 group-hover:text-gray-800 dark:group-hover:text-white">{username}</span>
           <svg className="w-3 h-3 shrink-0 ml-1 fill-current text-gray-400 dark:text-gray-500" viewBox="0 0 12 12">

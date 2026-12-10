@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import { NavLink, useLocation } from "react-router-dom";
-import loginImage from '../images/logo-eoc.png';
+import loginImage from '../images/logo-kangaroo.webp';
 import SidebarLinkGroup from "./SidebarLinkGroup";
 
 function Sidebar({
