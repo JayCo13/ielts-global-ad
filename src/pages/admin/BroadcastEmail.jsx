@@ -367,7 +367,8 @@ function BroadcastEmail() {
                   {!countLoading && recipientStats && (
                     <div className="mt-3 text-xs text-gray-500 dark:text-gray-400 bg-gray-50 dark:bg-gray-700/40 rounded-xl p-3 leading-relaxed">
                       Tổng {recipientStats.total.toLocaleString()} email · đã loại:
-                      {' '}sai định dạng {recipientStats.bad_format}
+                      {' '}chưa đồng ý nhận email quảng cáo {(recipientStats.no_consent ?? 0).toLocaleString()}
+                      {' · '}sai định dạng {recipientStats.bad_format}
                       {' · '}đã hủy đăng ký / bị trả về / báo spam {recipientStats.suppressed ?? 0}
                       {' · '}mail tạm {recipientStats.disposable}
                       {' · '}địa chỉ ảo (test, noreply…) {recipientStats.placeholder}
